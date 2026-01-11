@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Web Competition 2025</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 40px 20px;
+      }
+
+      .feature-card {
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: 0.4s;
+        animation: fadeUp 1.5s ease;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-10px) scale(1.03);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .cta-banner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: linear-gradient(135deg, #024d98, #010b14);
+        color: white;
+        padding: 25px;
+        border-radius: 10px;
+        margin: 30px 20px;
+        flex-wrap: wrap;
+        animation: fadeIn 2.5s ease;
+      }
+
+      .cta-banner a {
+        background: #0066cc;
+        padding: 12px 20px;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .cta-banner a:hover {
+        background: #0080ff;
+        letter-spacing: 1px;
+      }
+
+      .testimonials {
+        text-align: center;
+        padding: 40px 20px;
+        background: var(--light);
+      }
+
+      .testimonial-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+        padding-top: 20px;
+      }
+
+      .testimonial {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        transition: 0.3s;
+        animation: zoomIn 1s ease;
+      }
+
+      .testimonial:hover {
+        transform: scale(1.04);
+      }
+
+      .countdown {
+        font-size: 30px;
+        font-weight: bold;
+        margin-top: 15px;
+        animation: blink 1s infinite alternate;
+      }
+
+      @keyframes blink {
+        from {
+          opacity: 1;
+        }
+        to {
+          opacity: 0.4;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="./images/colored-logo.png" alt="Logo" />
+      </div>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <div class="navlinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="teams.html">Teams</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="schedule.html">Schedule</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- BOOTSTRAP CAROUSEL -->
+    <!-- HERO VIDEO SECTION -->
+    <!-- HERO VIDEO SECTION WITH OVERLAY TEXT -->
+    <section class="hero-video position-relative">
+      <!-- Optional dark overlay -->
+      <div class="video-overlay"></div>
+
+      <video class="w-100" autoplay muted loop playsinline>
+        <source
+          src="./videos/4k Video ｜ Technology Looped Background ｜ No Copyright Loop Background Video.mp4"
+          type="video/mp4"
+        />
+      </video>
+
+      <!-- Overlay Text -->
+      <div class="video-text">
+        <h1>Saylani - WEB COMPETITION 2025</h1>
+        <p>Build. Compete. Win.</p>
+        <img src="./images/colored-logo.png" alt="" width="180px" />
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="container">
+      <h2 class="text-center mt-4 title">What Judges Will Evaluate?</h2>
+      <div class="features">
+        <div class="feature-card feature-card">
+          <h4>📐 Layout & Structure</h4>
+          <p>Use of Flexbox, Grid, alignment and spacing.</p>
+        </div>
+        <div class="feature-card feature-card">
+          <h4>🎨 UI/UX Design</h4>
+          <p>Colors, typography, creativity and visual appeal.</p>
+        </div>
+        <div class="feature-card feature-card">
+          <h4>📱 Responsiveness</h4>
+          <p>Works on Mobile, Laptop using media queries.</p>
+        </div>
+        <div class="feature-card feature-card">
+          <h4>⚡ Animations</h4>
+          <p>Transitions, hover effects, CSS animations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="cta-banner">
+      <div>
+        <h3>Think you can build the best website? 💻🔥</h3>
+        <p>Show your talent and claim your position!</p>
+      </div>
+      <a href="schedule.html">View Schedule</a>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <h2>What Students Say?</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p>"Amazing opportunity to show our creativity!"</p>
+          <strong>— Team Beta</strong>
+        </div>
+        <div class="testimonial">
+          <p>"We learned Flexbox & Grid while building!"</p>
+          <strong>— Team Alpha</strong>
+        </div>
+        <div class="testimonial">
+          <p>"Best frontend challenge for students!"</p>
+          <strong>— Team Gamma</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- RULES -->
+    <section class="container text-center my-5">
+      <h2 class="section-title">Competition Rules</h2>
+
+      <div class="rule-grid">
+        <div class="rule-card">
+          <i class="rule-icon">📄</i>
+          <h4>Minimum Pages</h4>
+          <p>Website must contain at least 5 pages</p>
+        </div>
+
+        <div class="rule-card">
+          <i class="rule-icon">📱</i>
+          <h4>Responsive Design</h4>
+          <p>Must work on mobile and desktop screens</p>
+        </div>
+
+        <div class="rule-card">
+          <i class="rule-icon">🚫</i>
+          <h4>No Plagiarism</h4>
+          <p>Copied templates will be disqualified</p>
+        </div>
+
+        <div class="rule-card">
+          <i class="rule-icon">📐</i>
+          <h4>Use Flex & Grid</h4>
+          <p>Layout must include Flexbox and CSS Grid</p>
+        </div>
+
+        <div class="rule-card">
+          <i class="rule-icon">🎞️</i>
+          <h4>Carousel Allowed</h4>
+          <p>Use Bootstrap 5 carousel in your design</p>
+        </div>
+
+        <div class="rule-card">
+          <i class="rule-icon">✨</i>
+          <h4>Animations</h4>
+          <p>Transitions & CSS animations required</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPANDED FOOTER -->
+    <footer class="bg-dark text-light pt-4 pb-3">
+      <section class="container">
+        <div class="row text-center text-md-start">
+          <!-- Column 1 -->
+          <div class="col-md-4 d-flex flex-column mb-3">
+            <h5 class="fw-bold">About Competition</h5>
+            <p class="small">
+              A platform for students to showcase their frontend skills using
+              HTML, CSS, Bootstrap, Flexbox & Grid.
+            </p>
+          </div>
+
+          <!-- Column 2 -->
+          <div class="col-md-4 d-flex flex-column mb-3">
+            <h5 class="fw-bold">Quick Links</h5>
+            <div class="d-flex flex-column gap-2 small">
+              <a href="index.html" class="text-light text-decoration-none"
+                >Home</a
+              >
+              <a href="teams.html" class="text-light text-decoration-none"
+                >Teams</a
+              >
+              <a href="gallery.html" class="text-light text-decoration-none"
+                >Gallery</a
+              >
+              <a href="schedule.html" class="text-light text-decoration-none"
+                >Schedule</a
+              >
+            </div>
+          </div>
+
+          <!-- Column 3 -->
+          <div class="col-md-4 d-flex flex-column mb-3">
+            <h5 class="fw-bold">Contact</h5>
+            <p class="small mb-1">
+              <strong>Email:</strong> competition@university.edu
+            </p>
+            <p class="small mb-1">
+              <strong>Location:</strong> Sukkur, Sindh, Pakistan
+            </p>
+            <div
+              class="d-flex justify-content-center justify-content-md-start gap-3 mt-2"
+            >
+              <a href="#" class="text-light"
+                ><i class="bi bi-facebook fs-5"></i
+              ></a>
+              <a href="#" class="text-light"
+                ><i class="bi bi-instagram fs-5"></i
+              ></a>
+              <a href="#" class="text-light"
+                ><i class="bi bi-linkedin fs-5"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div
+          class="d-flex justify-content-center mt-3 border-top border-secondary pt-2 small"
+        >
+          © 2025 Student Web Competition | Designed for Web Dev Challenge
+        </div>
+      </section>
+    </footer>
+
+    <!-- Bootstrap Icons (if not already included, add this in head) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Close mobile nav when a link is clicked
+      (function () {
+        const toggle = document.getElementById("nav-toggle");
+        const links = document.querySelectorAll(".navlinks a");
+
+        links.forEach((link) => {
+          link.addEventListener("click", () => {
+            if (toggle && window.matchMedia("(max-width: 768px)").matches) {
+              toggle.checked = false;
+            }
+          });
+        });
+
+        // Ensure menu is closed when resizing to desktop
+        window.addEventListener("resize", () => {
+          if (toggle && window.matchMedia("(min-width: 769px)").matches) {
+            toggle.checked = false;
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>
